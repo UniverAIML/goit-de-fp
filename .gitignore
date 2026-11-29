@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# local runtime artifacts
+.airflow/
+datalake/
+checkpoints/
+logs/
+spark-warehouse/
+metastore_db/
+derby.log

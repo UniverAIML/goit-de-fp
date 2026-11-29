@@ -1,0 +1,5 @@
+# Залежності Spark jobs для запуску з хоста (у Docker усе вже є в образі, див. docker/Dockerfile)
+pyspark>=3.5
+kafka-python>=2.2
+requests
+python-dotenv
